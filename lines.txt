@@ -1,0 +1,503 @@
+1
+Bjurhovda
+Kungshögsgatan
+Forntidsgatan
+Bjurhovdamotet
+Odensviplatsen
+Stentorpsgatan
+Adelsögatan
+Sjukhuset Västerås
+Hemdalsvägen
+Retortgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+Västgötegatan
+Stora Gatan
+Källgatan
+Oxbacken
+Tomtebovägen
+Sjöhagen
+Liegatan
+Hammarby C
+Bygatan
+Stålverksgatan
+Stångjärnsgatan
+Välljärnsgatan
+Vårdcentralen
+Bäckby C
+Smältverksgatan
+Rösegårdsgatan
+Skälbygatan
+Skälby
+
+2
+Björnöbadet
+Hamregatan
+Björnögården
+Björnöbron
+Pilotgatan
+Flottiljgatan
+Eskadergatan
+Edströmska gymnasiet
+Barometergatan
+Jaktplansgatan
+Vinggatan - Tillfällig hållplats
+Stadsträdgården
+Framnäs
+Vinggatan
+Mälarparksvägen
+Kraftverket
+Kungsängsgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+Västgötegatan
+Biskopsgatan
+Blåsbogatan
+Stora Gatan
+Smedjegatan
+Rudbecksgatan
+Universitetet
+Arosvallen
+Sångargatan
+Rocklunda S
+Rocklunda N
+Apalby
+Illervägen
+Södra Gryta
+Stövarvägen
+Drevervägen
+Önsta Centrum
+Blåregnsgatan
+Norra Gryta
+
+3
+Flygplatsen
+Lillhamra
+Barometergatan
+Jaktplansgatan
+Infanterigatan
+Rönnbergagatan
+Södergården
+Viksäng C
+Kraftverket
+Kungsängsgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+Västgötegatan
+Stora Gatan
+Källgatan
+Oxbacken
+Kronvägen
+Ormberget
+Vetterstorp
+Ringduvegatan
+Råby C
+Fredriksberg
+Hälleborg
+Skulptörvägen
+Konstnärsvägen
+Eriksborg
+Löpkranegatan
+Hallsta Gårdsgata
+IKEA
+Erikslund V
+
+4
+Finnslätten N
+Elektronikgatan
+Nätverksgatan
+Finnslätten
+Norra Malmaberg
+Karbenningsgatan
+Björskogsgatan
+Åkarhagsgatan
+Haga Parkgata
+Korsängen
+Ängsgärdsgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+Västgötegatan
+Stora Gatan
+Källgatan
+Oxbacken
+Jakobsbergsgatan
+Götgatan
+Drottninggatan
+Sotargatan
+Pettersbergsgatan
+Pettersberg C
+Ansgars gränd
+Brandstation
+Fatbursgatan
+Vallby C
+Kornbodsgatan
+Vallby N
+Hagaberg
+Brottberga
+Sätra
+Löpkranegatan
+Hallsta Gårdsgata
+IKEA
+Erikslund V
+
+5
+Hälla
+Tortunavägen
+Skiljebomotet
+Årbylundsgatan
+Klockartorpet
+Klockargatan
+Kungsängsgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+Västgötegatan
+Biskopsgatan
+Blåsbogatan
+Stora Gatan
+Smedjegatan
+Rudbecksgatan
+Norra Ringvägen
+Kristiansborgsbadet
+Gesällgatan
+Skallbergstorget
+Dybecksgatan
+Karlfeldtsplatsen
+Bellmansgatan
+Nordanbymotet
+Isolatorvägen
+Tunbytorp
+Tunbytorpsgatan
+Transformatorgatan
+Tunbytorp N
+Returvägen
+
+6
+Finnslätten N
+Stolpgatan
+Stenbygatan
+Stenby
+Bangatan
+Svärdsliljegatan
+Hästhovsgatan
+Humlegatan
+Långmårtensgatan
+Tegnér
+Kopparlunden
+Västerås Central
+Västgötegatan
+Biskopsgatan
+Blåsbogatan
+Stora Gatan
+Smedjegatan
+Rudbecksgatan
+Universitetet
+Arosvallen
+Sångargatan
+Rocklunda S
+Rocklunda N
+Apalby
+Åshagen
+Billsta
+Bandygatan
+Diskusgatan
+Släggkastargatan
+Östra Ringvägen
+Rönnby C
+
+7
+Västerås Central
+Strandbron
+Lögarängen
+Oljevägen
+Kolvägen
+Örjansgränd
+Munkbovägen
+Trundhem
+Hacksta
+
+14
+Norra Haga
+Rekylgatan
+Skyttegatan
+Furugatan
+Åkarhagsgatan
+Gunnilbogatan
+Lövstagatan
+Malmabergsskolan
+Tråddragargatan
+Adelsögatan
+Stentorpsgatan
+Sjukhuset Västerås, Huvudingången
+Hemdalsvägen
+Retortgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+Västgötegatan
+Stora Gatan
+Källgatan
+Oxbacken
+Tomtebovägen
+Djuphamnsvägen
+Hammarbacksvägen
+Karlavagnsgatan
+Stjärngatan
+Narvavägen
+Vetterslund
+Stengatan
+Ringduvegatan
+Råby C
+Fredriksberg
+Axel Oxenstiernas Gata
+Puddelugnsgatan
+Välljärnsgatan
+Vårdcentralen
+Bäckby C
+Smältverksgatan
+Rösegårdsgatan
+Plåtverksgatan
+Bandverksgatan
+Bäckby N
+Erikslund V
+IKEA
+Hallsta Gårdsgata
+Löpkranegatan
+Eriksborg, Huvudingången
+
+15
+Öster Mälarstrand
+Råsegelgatan
+Mälarparksvägen
+Kraftverket
+Kungsängsgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+
+21
+Tillberga
+Tillberga Centrum
+Konduktörsvägen
+Alvesta
+Isblocksvägen
+Rundhällsvägen
+Alvestavägen
+Badelundavägen
+Almvägen
+Renvägen
+Lundamotet
+Nordanbymotet
+Gideonsbergsmotet
+Bergslagsvägen
+Gesällgatan
+Kristiansborgsbadet
+Kopparlunden
+Västerås Central
+Västgötegatan
+Biskopsgatan
+Blåsbogatan
+Stora Gatan
+Smedjegatan
+Rudbecksgatan
+Universitetet
+Arosvallen
+Sångargatan
+Rocklunda S
+Rocklunda N
+Apalby
+Åshagen
+Billsta
+Rönnby vsk
+Åby
+Lista
+Åkesta
+Forsby
+Gillberga
+Södra Nackby
+Norra Nackby
+Södra Läjde
+Norra Läjde
+Skultuna k:a
+Berga vsk
+Katthedsvägen
+Lärkvägen
+Skogsgårdsvägen
+Östra Ringvägen
+Skultuna
+
+22
+Irsta
+Sveaborgsvägen
+Ymergatan
+Hagbyholm
+Klinta
+Hässlögatan
+Hälla
+Tortunavägen
+Skiljebomotet
+Knektgatan
+Kungsängsgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+Strandbron
+Lögarängen
+Oljevägen
+Kolvägen
+Johannisberg
+Lövudden
+Ekbacken
+Enhagen
+Barkarö bygata
+Gotövägen
+Örtagården
+
+23
+Västerås Central
+Strandbron
+Lögarängen
+Oljevägen
+Kolvägen
+Johannisberg
+Lövudden
+Ekbacken
+Enhagen
+Kalvudden
+Fullerö vsk
+Eriksbo N
+Eriksbo
+Skogsbrynet
+Gångholmen
+Klockargårdsvägen
+Tidö Lindö
+
+24
+Västerås Central
+Östra Ringvägen
+Pilgatan
+Kungsängsgatan
+Knektgatan
+Skiljebomotet
+Tortunavägen
+Skälby vsk
+Tibble
+Anundshög
+Långby
+Sörby vsk
+Berga
+Stora Hejarne vsk
+Vedby
+Gustavsberg
+Kolmsta V
+Kolmsta
+Ramsta
+Almsta
+Frögärde
+Hallstaberg
+Valla
+Vallhalla
+Björksta k:a
+Skarsvad
+Orresta
+Karlsrovägen
+Kärsta S
+Kärsta
+Brandstationen
+Breds vsk
+Broby vsk
+Vida vsk
+Krondal
+Grindbo
+Lilla Ängesta
+Öster Råby
+Långbo Ö
+Långbo V
+Vändle skola
+Tortuna k:a
+Tortuna
+Nicktuna
+Sör Hälla
+Stolpbo
+Ingeberga
+Myrby
+Tuna
+
+25
+Gäddeholm
+Betesvägen
+Hagbyholm
+Klinta
+Hässlögatan
+Hälla
+Tortunavägen
+Skiljebomotet
+Knektgatan
+Kungsängsgatan
+Pilgatan
+Östra Ringvägen
+Västerås Central
+
+31
+Sevalla
+Labacken vsk
+Attersta
+Vrian
+Hedensberg
+Tortuna vsk
+Tillberga k:a
+Hällby
+Konduktörsvägen
+Tillberga Centrum
+Tillberga
+
+32
+Gruffet
+Lagersberg
+Lilla Åsby
+Stora Åsby
+Hornsvik
+Horn
+Strömsholmsvägen
+Jordmarken
+Borgåsund
+Rytternevägen
+Stora Ekeby
+Skogsholmen
+Tibble vsk
+Svånö
+Rytterne k:a
+Fiholm
+Sylta
+Åkerby V
+Åkerby
+Vikhus
+Tidö vsk
+Lövsta Skattgården
+Lövsta Solhem
+Lövsta gård
+Norrlövsta
+Askö vsk
+Näsby vsk
+Boda
+Galttegen
+Örtagården
+
+36
+Östanbro
+Lugnet
+Karleby
+Ändesta vsk
+Darsta
+Väsby
+Kärrbo vsk
+Panko Ö
+Panko V
+Hagalund
+Solhem
+Irsta k:a
+Irsta
