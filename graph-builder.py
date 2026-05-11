@@ -38,14 +38,17 @@ f.close()
 # Now, we have the stops in order on all the lines.
 # We will now iterate over all the lines and connect the stops with one connection.
 
+
 def sort_stop_connections(stop):
     return len(lines_visiting_stops[stop])
+
 
 def filter_no_connection_stops(stop):
     if len(lines_visiting_stops[stop]) > 1:
         return True
     else:
         return False
+
 
 connections = dict()
 
@@ -67,12 +70,23 @@ def wayfind(current_route, end_stop, max_depth):
         return []
     print(f"Log: finding route from {current_route[-1]} to {end_stop}")
     # We find all stops that actually have connections at all.
-    nonstop_connection_stops = list(filter(filter_no_connection_stops, sorted(connections[current_route[-1]], key=sort_stop_connections, reverse=True)))
-    if end_stop in nonstop_connection_stops:
-        print(f"Log: end stop is in nonstop connections, full route is {current_route + [end_stop]}")
+    nonstop_connection_stops = list(
+        filter(
+            filter_no_connection_stops,
+            sorted(
+                connections[current_route[-1]], key=sort_stop_connections, reverse=True
+            ),
+        )
+    )
+    nonstop_stops = connections[current_route[-1]]
+    if end_stop in nonstop_stops:
+        print(
+            f"Log: end stop is in nonstop connections, full route is {current_route + [end_stop]}"
+        )
         print("Returning: ", current_route + [end_stop])
         return current_route + [end_stop]
     else:
+        print(f"{end_stop} was not found in {nonstop_stops}")
         for conn in nonstop_connection_stops:
             res = wayfind(current_route + [conn], end_stop, max_depth - 1)
             if res != []:
@@ -83,4 +97,6 @@ def wayfind(current_route, end_stop, max_depth):
                 print("Returning: ", [])
                 return []
 
+
 print(wayfind(["Irsta"], "Apalby", 3))
+print(wayfind(["Panko V"], "Hornsvik", 5))
